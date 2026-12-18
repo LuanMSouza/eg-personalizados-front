@@ -1,6 +1,7 @@
-# A base aponta para site-novo para a Netlify nao detectar o Next da raiz
-# e nao aplicar o plugin @netlify/plugin-nextjs (que derrubava o deploy).
-# O site Next antigo fica preservado no repo, so nao e mais o que vai ao ar.
-# Rollback: apagar este arquivo e a pasta site-novo, e dar push.
+# Site novo da Érika (estatico), aprovado pelo Luan em 18/12/2026.
+# O site antigo em Next continua no repo, so nao e mais o que vai ao ar.
+# Para voltar ao site antigo: apagar este arquivo e a pasta site-novo, e dar push.
+# O plugin @netlify/plugin-nextjs foi removido pela interface da Netlify, ele era origin ui.
 [build]
-  base = "site-novo"
+  command = "echo 'EG Personalizados: site estatico, nada para compilar'"
+  publish = "site-novo"
