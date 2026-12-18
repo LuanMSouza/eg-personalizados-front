@@ -1,0 +1,6 @@
+# Site novo da Érika (estatico), aprovado pelo Luan em 18/12/2026.
+# O site antigo em Next continua no repo, so nao e mais o que vai ao ar.
+# Para voltar ao site antigo: apagar este arquivo e a pasta site-novo, e dar push.
+[build]
+  command = "echo 'site estatico, nada para compilar'"
+  publish = "site-novo"

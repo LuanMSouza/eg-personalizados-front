@@ -1,0 +1,67 @@
+/* Vida do site: entradas, rolagem, parallax leve e micro-interações.
+   Tudo desligado para quem prefere movimento reduzido. */
+
+/* entrada da abertura em camadas */
+@keyframes sobe{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.abertura-centro>*{animation:sobe .8s cubic-bezier(.2,.7,.3,1) both}
+.abertura-centro>*:nth-child(2){animation-delay:.1s}
+.abertura-centro>*:nth-child(3){animation-delay:.2s}
+.abertura-centro>*:nth-child(4){animation-delay:.3s}
+.abertura-centro>*:nth-child(5){animation-delay:.4s}
+.faixa-fotos figure{animation:sobe .9s cubic-bezier(.2,.7,.3,1) both}
+.faixa-fotos figure:nth-of-type(2){animation-delay:.15s}
+.faixa-fotos figure:nth-of-type(3){animation-delay:.3s}
+
+/* zoom lento e flutuação suave das fotos da colagem */
+@keyframes zoomLento{from{transform:scale(1)}to{transform:scale(1.07)}}
+.faixa-fotos .meio img{animation:zoomLento 9s ease-in-out infinite alternate}
+@keyframes flutua{from{margin-top:0}to{margin-top:-9px}}
+.faixa-fotos figure:first-of-type{animation:sobe .9s cubic-bezier(.2,.7,.3,1) both,flutua 6s 1.2s ease-in-out infinite alternate}
+.faixa-fotos figure{transition:box-shadow .3s}
+.faixa-fotos figure:hover{box-shadow:0 20px 40px rgba(67,48,58,.24)}
+
+/* pétalas caindo só na abertura */
+.petala{position:absolute;top:-14px;width:13px;height:17px;border-radius:80% 4px 80% 4px;
+  background:var(--pessego);opacity:.55;z-index:1;pointer-events:none;animation:cair linear infinite}
+.petala.p1{left:8%;animation-duration:11s}
+.petala.p2{left:32%;animation-duration:14s;animation-delay:2s;background:var(--rosa);opacity:.35}
+.petala.p3{left:55%;animation-duration:12s;animation-delay:4s}
+.petala.p4{left:76%;animation-duration:15s;animation-delay:1s;background:var(--rosa);opacity:.3}
+.petala.p5{left:92%;animation-duration:10s;animation-delay:5s}
+@keyframes cair{to{transform:translateY(330px) translateX(26px) rotate(320deg);opacity:0}}
+
+/* selo redondo girando devagar */
+.selo{position:absolute;left:-14px;bottom:6px;width:104px;height:104px;z-index:4;
+  background:var(--branco);border-radius:50%;box-shadow:0 10px 26px rgba(67,48,58,.18);
+  display:flex;align-items:center;justify-content:center}
+.selo svg{position:absolute;inset:5px;animation:gira 16s linear infinite}
+.selo svg text{font-size:10.2px;font-weight:800;letter-spacing:.16em;fill:var(--rosa-escuro);font-family:'Nunito',sans-serif}
+.selo-centro{font-family:'Quicksand',sans-serif;font-weight:700;font-size:1.3rem;color:var(--rosa)}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(max-width:860px){.selo{width:88px;height:88px;left:2px;bottom:-8px}}
+
+/* letreiro correndo */
+.letreiro{overflow:hidden;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);
+  padding:.7rem 0;background:var(--branco)}
+.letreiro-trilha{display:flex;gap:1.6rem;width:max-content;animation:corre 26s linear infinite;
+  font-family:'Quicksand',sans-serif;font-size:1.05rem;color:var(--rosa-escuro);white-space:nowrap}
+.letreiro-trilha i{color:var(--pessego);font-style:normal}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* revelação na rolagem */
+.revelar{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1)}
+.revelar.visivel{opacity:1;transform:none}
+
+/* micro-interações */
+.mural-item img{transition:transform .6s cubic-bezier(.2,.7,.3,1),box-shadow .3s}
+.mural-item:hover img{transform:scale(1.02);box-shadow:0 14px 30px rgba(67,48,58,.18)}
+.item{transition:background .25s,padding-left .25s}
+.item:hover{background:var(--branco);padding-left:.6rem}
+.botao,.botao-whats-topo{transition:transform .2s,background .2s,box-shadow .2s}
+.botao:hover,.botao-whats-topo:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(169,37,94,.25)}
+.produto>img{animation:sobe .8s cubic-bezier(.2,.7,.3,1) both}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .revelar{opacity:1;transform:none}
+}
