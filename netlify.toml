@@ -1,7 +1,7 @@
 # Site novo da Érika (estatico), aprovado pelo Luan em 18/12/2026.
 # O site antigo em Next continua no repo, so nao e mais o que vai ao ar.
 # Para voltar ao site antigo: apagar este arquivo e a pasta site-novo, e dar push.
-# O plugin @netlify/plugin-nextjs foi removido pela interface da Netlify, ele era origin ui.
+# Em 19/12/2026 o site publico passou a ser servido pela VPS do Luan; o projeto Netlify nao responde mais pelo dominio (o plugin @netlify/plugin-nextjs, origin ui, nunca foi removido e seguia barrando os deploys).
 [build]
   command = "echo 'EG Personalizados: site estatico, nada para compilar'"
   publish = "site-novo"
