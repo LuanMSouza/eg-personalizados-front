@@ -19,7 +19,7 @@ document.querySelectorAll("[data-whats]").forEach((a) => {
 function itemCatalogo(p) {
   const a = document.createElement("a");
   a.className = "item";
-  a.href = "produto.html?p=" + p.slug;
+  a.href = "produto?p=" + p.slug;
   a.innerHTML =
     '<img loading="lazy" src="' + p.foto + '" alt="' + p.nome + '">' +
     '<div class="item-texto"><h3>' + p.nome + "</h3>" +
