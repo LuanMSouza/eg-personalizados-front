@@ -20,7 +20,7 @@ const PRODUTOS = [
   { slug: "caixa-meia-bala", nome: "Caixa Meia Bala", categoria: "Caixinhas", preco: 6.00, unidade: "por unidade", foto: "fotos/caixa-meia-bala.jpeg",
     resumo: "Versão menor da caixa bala, ideal para lembrancinha delicada.",
     inclui: ["Caixa meia bala personalizada no tema da festa", "Aplique em camadas com efeito 3D"], minimo: "10 unidades" },
-  { slug: "caixa-piramide", nome: "Caixa Pirâmide", categoria: "Caixinhas", preco: 6.00, unidade: "por unidade", foto: "fotos/caixa-piramide.png",
+  { slug: "caixa-piramide", nome: "Caixa Pirâmide", categoria: "Caixinhas", preco: 6.00, unidade: "por unidade", foto: "fotos/caixa-piramide.webp",
     resumo: "Formato pirâmide que dá altura e movimento para a mesa.",
     inclui: ["Caixa pirâmide personalizada no tema da festa", "Aplique em camadas com efeito 3D", "Laço de cetim"], minimo: "10 unidades" },
   { slug: "caixa-sushi", nome: "Caixa Sushi", categoria: "Caixinhas", preco: 6.00, unidade: "por unidade", foto: "fotos/caixa-sushi.jpeg",
